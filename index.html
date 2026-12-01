@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Zyrix is a free app that shows, with cartoons and quizzes, how small mistakes become breaches and scams, and how to stop them."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Free cartoons, quizzes and a chat robot that show how real attacks and scams happen, and how to stop them."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Free cartoons, quizzes and a chat robot that show how real attacks and scams happen, and how to stop them."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-e5aaJ8O97CN/d/CP3/R+0IuvoTvgijI5QLJeo6xQZnk=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://kzhpmotpicdpatotjhjn.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
 <style>[hidden]{display:none!important}html{color-scheme:dark;background:#070b14}body{margin:0}img{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,6 +74,45 @@ label { display: block; font-size: 13px; color: var(--muted); margin: 14px 0 6px
 input[type="text"], input[type="email"], input[type="password"], select { width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; color: var(--fg); padding: 11px 12px; font: inherit; }
 input:focus, select:focus { border-color: var(--cyan); }
 input[type="checkbox"], input[type="radio"] { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--cyan); flex: none; }
+.ts { margin: 12px 0 0; min-height: 65px; }
+.wa-chat { display: flex; flex-direction: column; gap: 6px; background: #0b141a; border: 1px solid var(--line); border-radius: 12px; padding: 12px; max-height: 52vh; overflow-y: auto; min-height: 120px; }
+.wa-b { max-width: 84%; padding: 8px 11px; border-radius: 10px; font-size: 15px; line-height: 1.4; white-space: pre-wrap; overflow-wrap: anywhere; color: #e9edef; }
+.wa-b.them { align-self: flex-start; background: #202c33; border-top-left-radius: 2px; }
+.wa-b.me { align-self: flex-end; background: #005c4b; border-top-right-radius: 2px; }
+.wa-b.note { align-self: center; background: transparent; color: #9fb0bd; font-size: 12px; text-align: center; }
+.wa-from { display: block; font-size: 12px; color: #53bdeb; margin-bottom: 2px; }
+.sim-choices { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.sim-choices .btn { text-align: left; white-space: normal; }
+.sim-card { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin: 10px 0; }
+.sim-card b { display: block; } .sim-card span { font-size: 13px; color: var(--muted); }
+#chk-in { width: 100%; box-sizing: border-box; background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: 10px; padding: 12px; font: inherit; font-size: 15px; resize: vertical; margin-top: 6px; }
+.sc-lvl { border-radius: 12px; border: 1px solid var(--line); padding: 14px; margin: 14px 0; }
+.sc-lvl h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.sc-lvl.low { border-color: var(--ok); } .sc-lvl.mid { border-color: var(--warn); } .sc-lvl.high { border-color: var(--danger); }
+.sc-bar { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; margin: 8px 0; }
+.sc-bar i { display: block; height: 100%; background: var(--ok); }
+.sc-lvl.mid .sc-bar i { background: var(--warn); } .sc-lvl.high .sc-bar i { background: var(--danger); }
+.sc-flag { border-left: 3px solid var(--warn); padding: 4px 0 4px 12px; margin: 10px 0; }
+.sc-flag b { display: block; } .sc-flag p { margin: 3px 0 0; font-size: 14px; color: var(--muted); }
+.sc-flag .loc { color: var(--cyan); }
+.warn-txt { color: var(--warn); }
+.rf { margin-top: 22px; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.rf summary { cursor: pointer; font-family: var(--font-display); font-size: 1.05rem; }
+.rf-ex { border-top: 1px solid var(--line); padding: 12px 0; }
+.rf-ex .msg { background: #0b141a; color: #e9edef; border-radius: 10px; padding: 10px 12px; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.rf-ex .row { margin-top: 8px; }
+.rf-res { margin-top: 8px; font-size: 14px; }
+.rf-res b { display: block; margin-bottom: 2px; }
+.sc-todo { margin: 6px 0 0 18px; padding: 0; font-size: 14px; } .sc-todo li { margin: 4px 0; }
+.mfa { position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,.72); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.mfa[hidden] { display: none; }
+.mfa-box { background: var(--panel, #0c1422); color: var(--text, #e8eef7); border: 1px solid var(--line, #24324a); border-radius: 14px; padding: 20px; max-width: 380px; width: 100%; max-height: 92vh; overflow: auto; }
+.mfa-box h3 { margin: 0 0 8px; }
+.mfa-box p { margin: 8px 0; font-size: 14px; }
+.mfa-box img { background: #fff; padding: 8px; border-radius: 8px; width: 180px; height: 180px; display: block; margin: 8px auto; }
+.mfa-box code { word-break: break-all; font-size: 12px; }
+.mfa-box input { width: 100%; box-sizing: border-box; font-size: 22px; letter-spacing: 6px; text-align: center; margin: 8px 0; }
+.mfa-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
 .err { color: var(--danger); font-size: 13px; min-height: 20px; margin: 12px 0 0; }
 .note { font-size: 12px; color: var(--muted); margin: 14px 0 0; }
 .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
@@ -534,10 +573,12 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
           <label for="f-email">Email</label>
           <input id="f-email" type="email" autocomplete="email" placeholder="you@example.com">
           <label for="f-pass">Password</label>
-          <input id="f-pass" type="password" autocomplete="current-password" placeholder="At least 8 characters">
+          <input id="f-pass" type="password" autocomplete="current-password" placeholder="Your password">
+          <div id="ts" class="ts" hidden></div>
           <p class="err" id="err" role="alert" aria-live="polite"></p>
           <div class="row">
             <button class="btn btn-primary" id="go" type="submit">Log in</button>
+            <button class="btn btn-sm" id="forgot" type="button">Forgot password?</button>
           </div>
           <p class="note" id="auth-note">New? Tap Sign up first. Your password is scrambled, so nobody can read it. We log cases opened, quiz scores and questions Zy missed. Never type secrets into Zy.</p>
         </form>
@@ -561,12 +602,12 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       </div>
       <p class="note">Everything here uses made-up people and fake data. Nothing real is touched.</p>
       <div class="ticker" aria-hidden="true"><i>LIVE</i><span id="ticker"></span></div>
-      <div class="row about-go"><button class="btn btn-primary" id="aboutgo" type="button">Start exploring</button><button class="btn" id="aboutout" type="button">Log out</button></div>
+      <div class="row about-go"><button class="btn btn-primary" id="aboutgo" type="button">Start exploring</button><button class="btn" id="aboutchk" type="button">Is this a scam?</button><button class="btn" id="aboutsim" type="button">Play a chat</button><button class="btn" id="aboutout" type="button">Log out</button></div>
     </section>
 
     <section id="view-app" hidden>
       <div class="bar" style="padding-top:0">
-        <div class="who"><span>Signed in as <b id="who"></b></span><button class="btn btn-sm" id="instbtn" type="button" hidden>Install app</button><button class="btn btn-sm" id="ownbtn" type="button" hidden>Owner console</button><button class="btn btn-sm" id="out" type="button">Log out</button></div>
+        <div class="who"><span>Signed in as <b id="who"></b></span><button class="btn btn-sm" id="instbtn" type="button" hidden>Install app</button><button class="btn btn-sm" id="chkbtn" type="button">Scam check</button><button class="btn btn-sm" id="simbtn" type="button">Chat scenarios</button><button class="btn btn-sm" id="ownbtn" type="button" hidden>Owner console</button><button class="btn btn-sm" id="out" type="button">Log out</button></div>
       </div>
       <div class="head">
         <h1>Savanna Credit</h1>
@@ -588,6 +629,51 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       <div class="labs" id="labs"></div>
       <div class="detail card" id="detail"></div>
       <div class="spacer"></div>
+    </section>
+    <section id="view-sim" hidden>
+      <h2>Chat scenarios</h2>
+      <p class="mini">You are in the chat. Pick what to reply and see what happens. Nothing here is real, and nobody is graded. If you fall for it, you see the clues and try again.</p>
+      <div class="who"><button class="btn btn-sm" id="simback" type="button">Back</button></div>
+      <div id="sim-list"></div>
+      <div id="sim-play" hidden>
+        <h3 id="sim-title"></h3>
+        <div class="wa-chat" id="sim-chat" aria-live="polite" tabindex="0"></div>
+        <div id="sim-choices" class="sim-choices"></div>
+        <div id="sim-end"></div>
+      </div>
+    </section>
+    <section id="view-check" hidden>
+      <h2>Is this a scam?</h2>
+      <p class="mini">Paste a message you got by SMS, WhatsApp or email. Zyrix looks for the tricks scammers use. It runs on your phone. Nothing you paste is sent or saved anywhere.</p>
+      <div class="who"><button class="btn btn-sm" id="chkback" type="button">Back</button></div>
+      <label for="chk-in">The message</label>
+      <textarea id="chk-in" rows="6" maxlength="3000" placeholder="Paste the message here. Remove your own name and numbers first if you like."></textarea>
+      <div class="row"><button class="btn btn-primary" id="chk-go" type="button">Check it</button><button class="btn" id="chk-clear" type="button">Clear</button></div>
+      <p class="mini">Try an example:</p>
+      <div class="row" id="chk-ex"></div>
+      <div id="ai-box" hidden>
+        <p class="sub">Plain-language AI check (optional)</p>
+        <p class="mini warn-txt"><b>Never paste a real password, PIN, OTP code or card number.</b> Remove them first. The AI is Google Gemini, so the text you check is sent to Google. Use it for learning, not for private data.</p>
+        <label class="mini"><input type="checkbox" id="ai-ok"> I have removed all passwords, PINs, OTP codes and card numbers.</label>
+        <div class="row"><button class="btn" id="ai-go" type="button">Explain with AI</button></div>
+      </div>
+      <div id="chk-out" aria-live="polite"></div>
+      <details class="rf" id="rf">
+        <summary>Real or fake? Learn what bank messages look like</summary>
+        <p class="mini">Each example is made up. Tap what you think, then read why. Banks publish their own warning signs, so check your bank's website too.</p>
+        <div id="rf-list"></div>
+        <p class="sub">A bank will never ask you to</p>
+        <ul class="sc-todo">
+          <li>Share your PIN or banking password</li>
+          <li>Share a one-time password (OTP)</li>
+          <li>Share your card CVV</li>
+          <li>Click a link to verify or unlock your account</li>
+          <li>Move money to a "safe account"</li>
+          <li>Download software or an app to "secure" your device</li>
+          <li>Approve a transaction in its app that you did not start</li>
+        </ul>
+        <p class="mini">Source: Standard Bank's published fraud rules (South Africa site). Check the Namibian Standard Bank site too.</p>
+      </details>
     </section>
     <section id="view-owner" hidden>
       <h2>Owner console</h2>
@@ -791,7 +877,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     var s = m === 'signup';
     $('#tab-login').setAttribute('aria-selected', String(!s));
     $('#tab-signup').setAttribute('aria-selected', String(s));
-    $('#name-wrap').hidden = !s;
+    $('#name-wrap').hidden = !s; $('#forgot').hidden = s;
     $('#go').textContent = s ? 'Create account' : 'Log in';
     $('#f-pass').setAttribute('autocomplete', s ? 'new-password' : 'current-password');
     $('#err').textContent = '';
@@ -806,10 +892,33 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     if (/already|registered/.test(m)) return 'That email already has an account. Press Log in.';
     if (/invalid login|invalid credentials/.test(m)) return 'Wrong email or password. If you have no account yet, press Sign up.';
     if (/confirm/.test(m)) return 'Check your email and press the link to confirm, then log in.';
-    if (/password/.test(m)) return 'Use a stronger password with at least 8 characters.';
+    if (/password/.test(m)) return 'Use a stronger password with at least 10 characters, with letters and numbers.';
     if (/email/.test(m)) return 'Enter a valid email address.';
     return 'Something went wrong. Try again.';
   }
+  var COMMON = /^(password|passw0rd|12345678|123456789|1234567890|qwertyuiop|iloveyou|admin123|welcome1|letmein|zyrix|namibia|nust)/i;
+  function pwProblem(p, email) {
+    if (p.length < 10) return 'Use a password with at least 10 characters.';
+    if (!/[a-z]/i.test(p) || !/[0-9]/.test(p)) return 'Mix letters and numbers in your password.';
+    if (COMMON.test(p) || /^(.)\1+$/.test(p)) return 'That password is too easy to guess. Pick another.';
+    var loc = (email || '').split('@')[0]; if (loc.length >= 4 && p.toLowerCase().indexOf(loc) >= 0) return 'Do not put your email name in your password.';
+    return '';
+  }
+  /* robot check (Cloudflare Turnstile). Paste your site key between the quotes to turn it on. */
+  var TS_KEY = '';
+  var tsTok = '', tsId = null;
+  function tsInit() {
+    if (!TS_KEY || navigator.onLine === false || tsId !== null || document.getElementById('ts-js')) return;
+    var sc = document.createElement('script'); sc.id = 'ts-js'; sc.async = true;
+    sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+    sc.onload = function () { try { $('#ts').hidden = false; tsId = window.turnstile.render('#ts', { sitekey: TS_KEY, theme: 'dark', callback: function (t) { tsTok = t; }, 'expired-callback': function () { tsTok = ''; }, 'error-callback': function () { tsTok = ''; } }); } catch (e) {} };
+    sc.onerror = function () { sc.remove(); };
+    document.head.appendChild(sc);
+  }
+  function tsReset() { tsTok = ''; try { if (tsId !== null) window.turnstile.reset(tsId); } catch (e) {} }
+  tsInit(); window.addEventListener('online', tsInit);
+  /* slow down repeated wrong passwords on this device (the server also limits) */
+  var LK = { n: 0, until: 0 };
   $('#auth').addEventListener('submit', function (e) {
     e.preventDefault();
     if (busy) return;
@@ -817,15 +926,20 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('Enter a valid email address.');
     if (mode === 'signup') {
       if (!name) return fail('Enter your name.');
-      if (pass.length < 8) return fail('Use a password with at least 8 characters.');
+      var pw = pwProblem(pass, email); if (pw) return fail(pw);
     } else if (!pass) return fail('Enter your password.');
     if (navigator.onLine === false) return fail('You are offline. Connect to the internet to log in or sign up.');
+    if (mode !== 'signup' && Date.now() < LK.until) return fail('Too many wrong tries. Wait ' + Math.ceil((LK.until - Date.now()) / 1000) + ' seconds.');
+    if (TS_KEY && !tsTok) { tsInit(); return fail('Tick the robot check box first.'); }
+    var sec = TS_KEY ? { gotrue_meta_security: { captcha_token: tsTok } } : {};
     busy = true; $('#go').disabled = true; $('#err').textContent = '';
     var p = mode === 'signup'
-      ? sbFetch('/auth/v1/signup?redirect_to=' + encodeURIComponent(location.origin + location.pathname.replace(/[^\/]*$/, '')), { email: email, password: pass, data: { name: name } })
-      : sbFetch('/auth/v1/token?grant_type=password', { email: email, password: pass });
+      ? sbFetch('/auth/v1/signup?redirect_to=' + encodeURIComponent(location.origin + location.pathname.replace(/[^\/]*$/, '')), Object.assign({ email: email, password: pass, data: { name: name } }, sec))
+      : sbFetch('/auth/v1/token?grant_type=password', Object.assign({ email: email, password: pass }, sec));
     p.then(function (r) {
-      if (!r.ok) return fail(niceError(r));
+      tsReset();
+      if (!r.ok) { if (mode !== 'signup' && /invalid login|invalid credentials/i.test((r.j && (r.j.msg || r.j.error_description || r.j.message)) || '')) { LK.n++; if (LK.n >= 5) LK.until = Date.now() + Math.min(600, 30 * Math.pow(2, LK.n - 5)) * 1000; } return fail(niceError(r)); }
+      LK.n = 0;
       if (!r.j.access_token) { setMode('login'); $('#err').textContent = 'Account created. Check your email, press the link, then log in.'; return; }
       saveSession(r.j);
       enter((r.j.user && r.j.user.user_metadata && r.j.user.user_metadata.name) || name || 'Friend');
@@ -870,11 +984,63 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       sbAuth('/rest/v1/usage_events', row, 'return=minimal').catch(function () {});
     } catch (e) {}
   }
+  function jwtAal(t) { try { return JSON.parse(atob(t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))).aal || 'aal1'; } catch (e) { return 'aal1'; } }
+  function ownerCheck(hasFactor) {
+    return sbAuth('/rest/v1/rpc/is_owner', {}).then(function (r) {
+      if (r.ok && r.j === true && $('#view-auth').hidden) { OWN.is = true; OWN.mfa = !!hasFactor; $('#ownbtn').hidden = false; }
+    });
+  }
   function checkOwner() {
-    OWN.is = false; $('#ownbtn').hidden = true;
-    sbAuth('/rest/v1/rpc/is_owner', {}).then(function (r) {
-      if (r.ok && r.j === true && $('#view-auth').hidden) { OWN.is = true; $('#ownbtn').hidden = false; }
+    OWN.is = false; OWN.mfa = false; $('#ownbtn').hidden = true;
+    var ss = readSession(); if (!ss || !ss.at) return;
+    sbFetch('/auth/v1/user', null, ss.at).then(function (r) {
+      var fs = (r.ok && r.j && r.j.factors) || [];
+      fs = fs.filter(function (x) { return x.factor_type === 'totp' && x.status === 'verified'; });
+      if (fs.length && jwtAal(ss.at) !== 'aal2') {
+        return mfaDialog({ title: 'Two-step login', text: 'Enter the 6-digit code from your authenticator app.', go: function (c) { return mfaVerify(fs[0].id, c); } })
+          .then(function (ok) { if (ok) return ownerCheck(true); });
+      }
+      return ownerCheck(fs.length > 0);
     }).catch(function () {});
+  }
+  function mfaVerify(id, code) {
+    return sbAuth('/auth/v1/factors/' + id + '/challenge', {}).then(function (c) {
+      if (!c.ok || !c.j || !c.j.id) return 'Could not start the check. Try again.';
+      return sbAuth('/auth/v1/factors/' + id + '/verify', { challenge_id: c.j.id, code: code }).then(function (v) {
+        if (v.ok && v.j && v.j.access_token) { saveSession(v.j); return ''; }
+        return 'Wrong code. Try again.';
+      });
+    });
+  }
+  function mfaEnrol() {
+    sbAuth('/auth/v1/factors', { factor_type: 'totp', friendly_name: 'Zyrix owner ' + Date.now() }).then(function (r) {
+      if (!r.ok || !r.j || !r.j.totp) { $('#ownmsg').textContent = 'Could not start set-up. Try again.'; return; }
+      mfaDialog({ title: 'Set up two-step login', text: 'Open an authenticator app (Google Authenticator, Microsoft Authenticator or Authy). Scan this picture, then type the 6-digit code it shows.', qr: r.j.totp.qr_code, secret: r.j.totp.secret, go: function (c) { return mfaVerify(r.j.id, c); } })
+        .then(function (ok) { if (ok) { OWN.mfa = true; loadOwner(); } });
+    });
+  }
+  function mfaDialog(o) {
+    return new Promise(function (resolve) {
+      var ov = oel('div', 'mfa'), bx = oel('div', 'mfa-box'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
+      bx.appendChild(oel('h3', '', o.title)); bx.appendChild(oel('p', '', o.text));
+      if (o.qr && /^data:image\//.test(o.qr)) { var im = oel('img'); im.alt = 'QR code for your authenticator app'; im.src = o.qr; bx.appendChild(im); }
+      if (o.secret) { var sp = oel('p', 'mini', 'Cannot scan? Type this key in the app: '); sp.appendChild(oel('code', '', o.secret)); bx.appendChild(sp); }
+      var inp = oel('input'); inp.type = 'text'; inp.inputMode = 'numeric'; inp.maxLength = 6; inp.autocomplete = 'one-time-code'; inp.setAttribute('aria-label', '6-digit code'); inp.placeholder = '000000';
+      var er = oel('p', 'err'); er.setAttribute('role', 'alert');
+      var row = oel('div', 'mfa-row'), ok = oel('button', 'btn', 'Confirm'), no = oel('button', 'btn btn-sm', 'Not now'); ok.type = 'button'; no.type = 'button';
+      row.appendChild(ok); row.appendChild(no); bx.appendChild(inp); bx.appendChild(er); bx.appendChild(row); ov.appendChild(bx); document.body.appendChild(ov); inp.focus();
+      function done(v) { document.removeEventListener('keydown', esc); ov.remove(); resolve(v); }
+      function esc(e) { if (e.key === 'Escape') done(false); }
+      document.addEventListener('keydown', esc);
+      function send() {
+        var c = inp.value.replace(/\s/g, ''); if (!/^\d{6}$/.test(c)) { er.textContent = 'Type the 6 digits.'; return; }
+        ok.disabled = true; er.textContent = '';
+        o.go(c).then(function (m) { if (!m) done(true); else { er.textContent = m; ok.disabled = false; inp.select(); } })
+          .catch(function () { er.textContent = 'Could not reach the server.'; ok.disabled = false; });
+      }
+      ok.addEventListener('click', send); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') send(); });
+      no.addEventListener('click', function () { done(false); });
+    });
   }
   function oel(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function obox(title) { var b = oel('div', 'own-box'); b.appendChild(oel('h3', '', title)); return b; }
@@ -893,6 +1059,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   function loadOwner() {
     var body = $('#ownbody'), msg = $('#ownmsg'); msg.textContent = 'Loading...'; body.textContent = '';
     if (!OWN.is) { msg.textContent = 'Not allowed.'; return; }
+    if (!OWN.mfa) { var wb = oel('div', 'own-box'); wb.appendChild(oel('h3', '', 'Protect this console')); wb.appendChild(oel('p', 'mini', 'Turn on two-step login so a stolen password cannot open it.')); var wbtn = oel('button', 'btn btn-sm', 'Set up two-step login'); wbtn.type = 'button'; wbtn.addEventListener('click', mfaEnrol); wb.appendChild(wbtn); body.appendChild(wb); }
     Promise.all([
       sbAuth('/rest/v1/rpc/owner_users', {}),
       sbAuth('/rest/v1/usage_events?select=kind,case_idx,score,note,created_at,user_id&order=created_at.desc&limit=2000', null)
@@ -930,6 +1097,299 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       sc.appendChild(tb); b5.appendChild(sc); body.appendChild(b5);
     }).catch(function () { msg.textContent = 'Could not reach the server.'; });
   }
+
+  /* ---- scam checker: runs only on the device, nothing is sent ---- */
+  var OFFICIAL = ['fnb.com.na','fnbnamibia.com.na','fnb.co.za','standardbank.com.na','standardbank.co.za','nedbank.com.na','bankwindhoek.com.na','mtc.com.na','telecom.na','namwater.com.na','namport.com.na','namra.org.na','nampol.gov.na','gov.na','paypal.com','microsoft.com','google.com','facebook.com','whatsapp.com'];
+  var BRANDS = ['fnb','standardbank','standard-bank','nedbank','bankwindhoek','bank-windhoek','mtc','telecom','namwater','namport','namra','nampol','paypal','microsoft','whatsapp','facebook','netflix','dhl'];
+  var SHORT = /^(bit\.ly|tinyurl\.com|t\.ly|cutt\.ly|is\.gd|rb\.gy|shorturl\.at|ow\.ly|tiny\.cc|goo\.gl)$/;
+  var BADTLD = /\.(xyz|top|click|icu|site|online|link|live|buzz|vip|shop|tk|ml|ga|cf|gq|cc|ru|cn)$/;
+  function chkLinks(t) {
+    var m = t.match(/(?:https?:\/\/|www\.)[^\s<>"')]+|\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|net|org|co|na|za|xyz|top|click|icu|site|online|link|live|buzz|vip|shop|tk|ml|ga|cf|gq|cc|ru|cn|info|biz)(?:\/[^\s<>"')]*)?/gi) || [];
+    return m.map(function (u) { var h = u.replace(/^https?:\/\//i, '').replace(/^www\./i, '').split(/[\/?#:]/)[0].toLowerCase(); return h; }).filter(function (h, i, a) { return h && a.indexOf(h) === i && h.indexOf('.') > 0; });
+  }
+  var SC_RULES = [
+    { id: 'secret', w: 40, t: 'Asks for a PIN, one-time code or card details',
+      why: 'Real banks and phone companies never ask you for your PIN, OTP (one-time password), password or card number, not by SMS, WhatsApp or phone call.',
+      loc: 'Namibian police and banks warn about fake bank callers who ask for an OTP to "reverse" a payment.',
+      test: function (l) { return /\b(otp|one[- ]?time (pin|password|code)|pin|password|cvv|card number|expiry|security code|verification code|id number|secret code)\b/.test(l) && /\b(send|give|share|provide|confirm|enter|reply|tell|forward|read out|verify|update)\b/.test(l); } },
+    { id: 'reverse', w: 30, t: 'Says money was sent by mistake or must be "reversed"',
+      why: 'Scammers say they paid you by mistake, or that a payment must be reversed, so you send money or a code back to them.',
+      loc: 'Reported in Namibia with fake bank messages and eWallet transfers.',
+      test: function (l) { return /(by mistake|wrong (deposit|number|account)|reverse (the|this|a)? ?(transaction|payment|transfer)|send (it|the money) back|refund (me|the))/.test(l); } },
+    { id: 'transfer', w: 40, t: 'Tells you to send money, airtime or a voucher',
+      why: 'Anyone who tells you to transfer money, buy airtime or send a voucher to get a prize, a job, or to fix a problem is a scammer.',
+      loc: 'MTC Maris warned about callers who tell people to choose "Transfer Money" on the mobile money menu.',
+      test: function (l) { return /(option\s*\d.{0,40}transfer money|\b(send|transfer|deposit|pay|buy)\b.{0,30}\b(airtime|voucher|ewallet|e-wallet|n\$|nad|money|cash|fee)\b)/.test(l); } },
+    { id: 'prize', w: 30, t: 'Says you won a prize',
+      why: 'You cannot win a draw you never entered. Prize messages are bait to get your card details or a fee.',
+      loc: 'MTC has warned about fake "lucky draw" and free phone calls that ask for card details.',
+      test: function (l) { return /(you (have )?won|winner|lucky draw|congratulations|free (phone|iphone|data|airtime|money)|claim (your|the) (prize|reward|gift))/.test(l); } },
+    { id: 'jobfee', w: 40, t: 'Job offer that asks you to pay',
+      why: 'A real employer never charges you to get a job. Fees for "registration", "medical", "uniform" or "admin" are a scam.',
+      loc: 'Namibian police and several state companies have warned about fake recruitment adverts.',
+      test: function (l) { return /\b(job|vacanc|recruit|hiring|position|employment|work permit)/.test(l) && /(fee|pay|deposit|registration|admin|uniform|medical|processing|n\$)/.test(l); } },
+    { id: 'jobshare', w: 35, t: 'Asks you to share a link with groups or friends',
+      why: 'Real applications never need you to forward a link to WhatsApp groups. This only spreads the scam.',
+      loc: 'A fake "NamWater recruitment" advert asked people to share a link with five groups.',
+      test: function (l) { return /(share|forward|send).{0,40}(link|post|message).{0,40}(\d+|five|ten|fifteen|many).{0,15}(groups?|friends|contacts)|(\d+|five|ten|fifteen).{0,15}(whatsapp )?(groups?|friends|contacts)/.test(l) && /(share|forward)/.test(l); } },
+    { id: 'pop', w: 25, t: 'Proof of payment from a person',
+      why: 'A "proof of payment" message can be faked. Money is only real when it shows in your own bank or wallet app.',
+      loc: 'FNB and the police warn about fake eWallet proof-of-payment messages from personal numbers.',
+      test: function (l) { return /(proof of payment|\bpop\b|payment confirmation|deposit slip|payment (has been )?(made|sent)|ewallet.{0,30}(sent|received))/.test(l); } },
+    { id: 'urgent', w: 20, t: 'Pushes you to hurry',
+      why: 'Scammers rush you so you do not stop to think. Real companies give you time.',
+      test: function (l) { return /(urgent|immediately|right now|act now|within \d+ ?(hours?|minutes?|mins?)|expires? (today|soon|in)|last chance|today only|final (notice|warning)|(account|card|sim|number).{0,25}(blocked|suspended|closed|deactivated|expire))/.test(l); } },
+    { id: 'threat', w: 20, t: 'Threatens you or pretends to be the police or tax office',
+      why: 'Fear is a scam tool. Police, NAMRA and banks do not threaten you by message or ask for payment to avoid arrest.',
+      test: function (l) { return /(arrest|warrant|legal action|court|police (case|report)|namra|tax (refund|debt)|fine of|blacklist)/.test(l); } },
+    { id: 'kin', w: 30, t: 'Someone you know "in trouble" on a new number',
+      why: 'Scammers pretend to be a child or relative with a new number who needs money fast. Always call the person on their old number.',
+      test: function (l) { return /(new number|lost (my )?phone|this is (your )?(son|daughter|mom|mum|dad|brother|sister|friend))/.test(l) && /(money|send|help|urgent|pay|airtime|emergency|hospital)/.test(l); } },
+    { id: 'invest', w: 35, t: 'Promises big or guaranteed returns',
+      why: 'Nobody can guarantee profit. "Double your money" and fast daily returns are the sign of a pyramid or fake investment.',
+      test: function (l) { return /(guaranteed|double your money|triple your|risk[- ]free|\d+ ?% ?(daily|weekly|per (day|week))|passive income|crypto.{0,20}(profit|returns?))/.test(l); } },
+    { id: 'parcel', w: 25, t: 'Asks for a delivery or customs fee',
+      why: 'Fake parcel messages ask for a small "delivery" fee. The link then steals your card details.',
+      test: function (l) { return /(parcel|package|delivery|courier|customs).{0,60}(fee|pay|charge|link|reschedule|failed)/.test(l); } },
+    { id: 'sim', w: 25, t: 'Asks you to update or register your SIM or ID',
+      why: 'Do not give out your ID or let anyone register a SIM in your name. Scammers use stolen identities.',
+      loc: 'The Namibian reported scammers using SIM cards registered in other people\'s names.',
+      test: function (l) { return /(sim (card )?(update|register|registration|swap|upgrade)|(update|verify|confirm).{0,20}(your )?(id|identity|kyc)|send (a )?(copy of )?(your )?id)/.test(l); } },
+    { id: 'callback', w: 25, t: 'Wants you to call back an unknown number',
+      why: 'Calling back some foreign numbers can cost you money. Do not call back numbers you do not know.',
+      loc: 'The Namibian warned about "missed call" scams that make you call back a premium number.',
+      test: function (l) { return /(call (me |us )?back|missed call|please call).{0,40}\+\d{6,}|\+(?!264)\d{6,}.{0,40}(call back|missed call)/.test(l); } },
+    { id: 'secrecy', w: 15, t: 'Asks you to keep it secret',
+      why: 'Scammers do not want you to ask family or your bank. Talking to someone you trust breaks the trick.',
+      test: function (l) { return /(don'?t tell|do not tell|keep (this|it) (a )?(secret|private|confidential)|tell no one|nobody must know)/.test(l); } },
+    { id: 'generic', w: 10, t: 'Does not use your name',
+      why: 'Messages that start "Dear customer" or "Dear user" are sent to thousands of people at once.',
+      test: function (l) { return /\bdear (customer|client|user|member|sir|madam|winner|beneficiary|account holder)\b/.test(l); } }
+  ];
+  function scamCheck(text) {
+    var low = text.toLowerCase().replace(/\s+/g, ' '), flags = [], score = 0, ids = {};
+    SC_RULES.forEach(function (r) { try { if (r.test(low)) { flags.push({ t: r.t, why: r.why, loc: r.loc }); score += r.w; ids[r.id] = 1; } } catch (e) {} });
+    var hosts = chkLinks(text), lookalike = [], short = [], bad = [], official = 0;
+    hosts.forEach(function (h) {
+      var off = OFFICIAL.some(function (d) { return h === d || h.slice(-(d.length + 1)) === '.' + d; });
+      if (off) { official++; return; }
+      if (SHORT.test(h)) short.push(h);
+      else if (BRANDS.some(function (b) { return new RegExp('(^|[.\\-])' + b.replace(/-/g, '\\-')).test(h); })) lookalike.push(h);
+      else if (BADTLD.test(h) || /^\d+\.\d+\.\d+\.\d+$/.test(h)) bad.push(h);
+    });
+    if (lookalike.length) { flags.push({ t: 'Link looks like a real company but is not its address', why: 'The link "' + lookalike[0] + '" uses a famous name, but real companies use their own exact web address. Type the address yourself instead.', loc: '' }); score += 40; ids.link = 1; }
+    if (short.length) { flags.push({ t: 'Hidden link (shortened)', why: 'Short links like "' + short[0] + '" hide where they really go. Do not open them from a message you did not expect.', loc: '' }); score += 20; ids.link = 1; }
+    if (bad.length) { flags.push({ t: 'Unusual web address', why: 'The address "' + bad[0] + '" ends in a style often used by scam sites, or is just numbers.', loc: '' }); score += 20; ids.link = 1; }
+    if (hosts.length && !lookalike.length && !short.length && !bad.length && !official) { flags.push({ t: 'Contains a link', why: 'Links in unexpected messages are the main way scammers steal logins. Open your bank or company app yourself instead.', loc: '' }); score += 10; ids.link = 1; }
+    if (hosts.length && official && !lookalike.length) { flags.push({ t: 'Link uses an address we know', why: 'The address matches a well-known company, but a link can still be faked in other ways. Open the official app or site yourself.', loc: '' }); }
+    score = Math.min(100, score);
+    var level = score >= 70 ? 'high' : score >= 45 ? 'high' : score >= 20 ? 'mid' : 'low';
+    var title = score >= 70 ? 'Very likely a scam' : score >= 45 ? 'Likely a scam' : score >= 20 ? 'Be careful' : 'No strong warning signs found';
+    return { score: score, level: level, title: title, flags: flags, ids: ids };
+  }
+  function chkRender(res) {
+    var out = $('#chk-out'); out.textContent = '';
+    var box = oel('div', 'sc-lvl ' + res.level); box.appendChild(oel('h3', '', res.title));
+    var bar = oel('div', 'sc-bar'), fill = oel('i'); fill.style.width = Math.max(4, res.score) + '%'; bar.appendChild(fill); box.appendChild(bar);
+    box.appendChild(oel('p', 'mini', res.score >= 20 ? 'Warning signs found: ' + res.flags.length + '. Do not reply, click or pay yet.' : 'Nothing obvious matched. That does not mean it is safe. If you are unsure, ask your bank or someone you trust.'));
+    out.appendChild(box);
+    res.flags.forEach(function (f) { var d = oel('div', 'sc-flag'); d.appendChild(oel('b', '', f.t)); d.appendChild(oel('p', '', f.why)); if (f.loc) d.appendChild(oel('p', 'loc', f.loc)); out.appendChild(d); });
+    var td = [];
+    if (res.score >= 20 || res.flags.length) {
+      td.push('Do not reply, click any link, or call back.');
+      if (res.ids.secret || res.ids.reverse || res.ids.transfer) td.push('Never share a PIN, OTP, password or card number. Your bank never asks for them.');
+      if (res.ids.pop) td.push('Before you hand over goods or services, check in your OWN bank or wallet app that the money really arrived.');
+      if (res.ids.jobfee || res.ids.jobshare) td.push('Check the job on the company\'s official website or ask the company on a number you already trust. Never pay to get a job.');
+      td.push('Check with the real company using a phone number or app you already trust, not the one in the message.');
+      td.push('Block the number and report it to your bank or phone company, and to the police if you lost money.');
+      td.push('If you already shared a code or sent money, call your bank right now.');
+    } else {
+      td.push('If it asks for money, a code, or a link click, check with the real company first.');
+      td.push('Use your own app or a number you already trust.');
+    }
+    var h = oel('p', 'sub', 'What to do'); out.appendChild(h);
+    var ul = oel('ul', 'sc-todo'); td.forEach(function (x) { ul.appendChild(oel('li', '', x)); }); out.appendChild(ul);
+    out.appendChild(oel('p', 'mini', 'Zyrix is a guide, not a guarantee. New scams appear all the time.'));
+  }
+  var CHK_EX = [
+    ['Fake prize', 'CONGRATULATIONS! You have won N$5,000 in the lucky draw for recharging your airtime. To claim your prize send your card number, expiry date and the 3-digit code on the back. Act now, offer expires in 24 hours.'],
+    ['Bank OTP', 'Dear customer, N$4,500 was withdrawn from your account. If this was not you, reply with the OTP we just sent you so we can reverse the transaction immediately.'],
+    ['Job fee', 'VACANCY: Cleaners needed, no experience. To secure your position pay a registration fee of N$250 by eWallet and share this link with 5 WhatsApp groups to complete your application.'],
+    ['Proof of payment', 'I have sent N$1,200 to your eWallet, proof of payment attached. Please release the phone now, I am at the shop.']
+  ];
+  var chkFrom = 'app';
+  function chkOpen(from) { chkFrom = from; $('#view-app').hidden = true; $('#view-about').hidden = true; $('#view-owner').hidden = true; $('#view-sim').hidden = true; $('#view-check').hidden = false; window.scrollTo(0, 0); $('#chk-in').focus(); }
+  $('#chkbtn').addEventListener('click', function () { chkOpen('app'); });
+  $('#aboutchk').addEventListener('click', function () { chkOpen('about'); });
+  $('#chkback').addEventListener('click', function () { $('#view-check').hidden = true; $(chkFrom === 'about' ? '#view-about' : '#view-app').hidden = false; window.scrollTo(0, 0); });
+  $('#chk-go').addEventListener('click', function () {
+    var t = $('#chk-in').value.trim();
+    if (t.length < 8) { $('#chk-out').textContent = ''; $('#chk-out').appendChild(oel('p', 'err', 'Paste the message first.')); return; }
+    chkRender(scamCheck(t));
+  });
+  $('#chk-clear').addEventListener('click', function () { $('#chk-in').value = ''; $('#chk-out').textContent = ''; $('#chk-in').focus(); });
+  CHK_EX.forEach(function (x) { var b = oel('button', 'btn btn-sm', x[0]); b.type = 'button'; b.addEventListener('click', function () { $('#chk-in').value = x[1]; chkRender(scamCheck(x[1])); }); $('#chk-ex').appendChild(b); });
+
+  /* ---- playable chat scenarios (made-up people, real Namibian scam patterns) ---- */
+  var SIMS = [
+    { id: 'bank', title: 'The "bank" that messages you', sub: 'Someone says money left your account.', who: 'Savanna Credit Security',
+      nodes: {
+        start: { msgs: ['Savanna Credit Security: N$4,500 was just withdrawn from your account at an ATM in another town.', 'If this was not you, reply with the OTP we just sent you so we can reverse it. Hurry, it expires in 5 minutes!'],
+          choices: [['Oh no! The code is 482913', 'lost'], ['How do I know you are really the bank?', 'ask'], ['I will not reply. I will check my own banking app.', 'safe']] },
+        ask: { msgs: ['I already know your name, ID number and card ending 4471. Only the bank knows that.', 'Hurry or your account will be frozen!'],
+          choices: [['OK, the code is 482913', 'lost'], ['I will hang up and call the number on the back of my card.', 'safe']] },
+        lost: { end: { ok: false, title: 'The code gave them the keys', lesson: 'An OTP (one-time password) lets someone log in or move your money. They used fear and a deadline so you would not think.',
+          clues: ['A bank never asks you to reply with an OTP or PIN.', 'Knowing your name and ID does not prove they are the bank. Scammers buy leaked details.', '"Hurry" and "frozen" are pressure tricks.', 'Real banks do not ask you to "reverse" a payment by sending a code.'] } },
+        safe: { end: { ok: true, title: 'You stopped it', lesson: 'You did not trust the message. You checked with your own app or a number you already trust. That is exactly the right move.',
+          clues: ['Never share an OTP, PIN or password with anyone.', 'Call the bank on the number on your card, not one from the message.', 'Block the number and report it to your bank.'] } } } },
+    { id: 'pop', title: 'The fake proof of payment', sub: 'You sell a phone. The buyer "already paid".', who: 'Buyer',
+      nodes: {
+        start: { msgs: ['Hi, I want the phone for N$1,200. I will pay by eWallet now.', 'Done! Proof of payment sent. (a screenshot of a message from a personal number)', 'Please release the phone, I am in a hurry, my taxi is waiting.'],
+          choices: [['Great, here is the phone.', 'lost'], ['Let me check my own banking app first.', 'check']] },
+        check: { msgs: ['The bank is slow today. It shows after 24 hours.', 'Look at the proof, it says sent! Why do you not trust me?'],
+          choices: [['OK, I trust the proof.', 'lost'], ['No money in my app, no phone. Come back when it shows.', 'safe']] },
+        lost: { end: { ok: false, title: 'The proof was fake', lesson: 'A screenshot or SMS can be made in seconds. You handed over the phone and no money ever arrived.',
+          clues: ['"Proof of payment" from a personal number is easy to fake.', 'Money is only real when you see it in your OWN bank or wallet app.', 'Hurry and a waiting taxi are pressure tricks.', 'Real payments do not "show after 24 hours" for an eWallet.'] } },
+        safe: { end: { ok: true, title: 'You kept your phone', lesson: 'You waited for the money to show in your own app. A real buyer will wait.',
+          clues: ['Check your own bank or wallet app before you release anything.', 'Never trust a screenshot as payment.', 'Meet in a safe public place.'] } } } },
+    { id: 'job', title: 'The job that costs money', sub: 'A "recruiter" offers work.', who: 'Recruitment Office',
+      nodes: {
+        start: { msgs: ['Good day! A big company is hiring cleaners and drivers. N$9,000 a month, no experience needed.', 'To secure your place pay a N$250 registration fee by eWallet.', 'Then share this link with 5 WhatsApp groups to finish your application.'],
+          choices: [['Pay the N$250 now.', 'lost'], ['Share the link first, to be safe.', 'spread'], ['Ask for the official advert on the company website.', 'ask']] },
+        ask: { msgs: ['No time for websites! Only 3 places are left.', 'Pay now or someone else gets your job.'],
+          choices: [['OK, I will pay.', 'lost'], ['Real jobs are never paid for. I will check the company\'s own website and walk away.', 'safe']] },
+        lost: { end: { ok: false, title: 'You paid for a job that does not exist', lesson: 'The "fee" was the whole point of the scam. The job was never real.',
+          clues: ['A real employer never charges you to get a job.', 'Very good pay for no experience is bait.', '"Only 3 places left" is a pressure trick.', 'Real vacancies are on the company\'s own official website.'] } },
+        spread: { end: { ok: false, title: 'You helped the scam spread', lesson: 'Forwarding the link put your friends and family in front of the scammer. This is how these adverts travel.',
+          clues: ['A real application never asks you to share a link with groups.', 'Check any vacancy on the company\'s own website before you share anything.', 'Warn your groups that it is a scam.'] } },
+        safe: { end: { ok: true, title: 'You walked away', lesson: 'You checked with the real company and refused to pay. Well done.',
+          clues: ['Never pay to get a job.', 'Check the vacancy on the official website.', 'Warn friends so they do not fall for it.'] } } } },
+    { id: 'kin', title: 'The child on a new number', sub: 'A message from "your child".', who: 'Unknown number',
+      nodes: {
+        start: { msgs: ['Mom, it is me. I dropped my phone, this is my new number.', 'I am stuck and I need N$800 of airtime and eWallet right now. Please do not tell dad.'],
+          choices: [['Oh my child! Sending it now.', 'lost'], ['Let me call your old number first.', 'old']] },
+        old: { msgs: ['My old phone is broken!! Just send it, please!!', 'I will explain later, I promise.'],
+          choices: [['OK, sending it.', 'lost'], ['I will call your sister or dad to check this first.', 'safe']] },
+        lost: { end: { ok: false, title: 'It was not your child', lesson: 'Scammers copy a profile picture and write as a family member. Love and worry make us act fast, and that is what they count on.',
+          clues: ['A new number plus an emergency is a classic trick.', '"Do not tell dad" is a secrecy trick.', 'They cannot take a call, only messages.', 'Always check with another family member or the old number.'] } },
+        safe: { end: { ok: true, title: 'You checked first', lesson: 'One call to another family member would have shown the truth. That small pause protects your money.',
+          clues: ['Call the person on a number you already know.', 'Agree a family safe word for emergencies.', 'Never send money or airtime on a message alone.'] } } } },
+    { id: 'prize', title: 'The lucky draw', sub: 'You "won" N$5,000.', who: 'Prize Office',
+      nodes: {
+        start: { msgs: ['CONGRATULATIONS! You won N$5,000 in the airtime lucky draw.', 'To claim it we need your card number, expiry date and the 3 digits on the back. You will also be on the radio!'],
+          choices: [['Wow! Here are my card details.', 'lost'], ['But I never entered a draw.', 'ask']] },
+        ask: { msgs: ['Everyone who recharged airtime is entered automatically.', 'The offer ends today, send your details now!'],
+          choices: [['OK, here are my card details.', 'lost'], ['I will check with the company on a number I already trust.', 'safe']] },
+        lost: { end: { ok: false, title: 'They emptied the card', lesson: 'With the card number, expiry date and 3-digit code, a scammer can spend your money online right away.',
+          clues: ['You cannot win a draw you never entered.', 'A real prize never needs your card details.', 'The deadline is a pressure trick.', 'Phone companies say they run no such draws by call or message.'] } },
+        safe: { end: { ok: true, title: 'You did not bite', lesson: 'You checked with the real company, not the number that messaged you. That is the safest habit there is.',
+          clues: ['Never give card details for a prize.', 'Contact the company on its official number.', 'Report the number to your phone company.'] } } } }
+  ];
+  var SIMDONE = {}; try { SIMDONE = JSON.parse(localStorage.getItem('zyrix.sims')) || {}; } catch (e) {}
+  var simCur = null, simFrom = 'app', simTok = 0;
+  var SIM_DELAY = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) ? 0 : 650;
+  function simList() {
+    var box = $('#sim-list'); box.textContent = '';
+    SIMS.forEach(function (sm) {
+      var c = oel('div', 'sim-card'), l = oel('div'); l.appendChild(oel('b', '', sm.title)); l.appendChild(oel('span', '', sm.sub + (SIMDONE[sm.id] ? ' · You spotted it ✓' : '')));
+      var b = oel('button', 'btn btn-primary btn-sm', SIMDONE[sm.id] ? 'Play again' : 'Play'); b.type = 'button'; b.addEventListener('click', function () { simStart(sm); });
+      c.appendChild(l); c.appendChild(b); box.appendChild(c);
+    });
+  }
+  function simBubble(cls, text, from) {
+    var b = oel('div', 'wa-b ' + cls);
+    if (from) b.appendChild(oel('span', 'wa-from', from));
+    b.appendChild(document.createTextNode(text)); $('#sim-chat').appendChild(b);
+    try { $('#sim-chat').scrollTop = $('#sim-chat').scrollHeight; } catch (e) {}
+    try { Sound.blip(cls === 'me' ? 520 : 700); } catch (e) {}
+  }
+  function simStart(sm) {
+    simCur = sm; simTok++; $('#sim-list').hidden = true; $('#sim-play').hidden = false;
+    $('#sim-title').textContent = sm.title; $('#sim-chat').textContent = ''; $('#sim-choices').textContent = ''; $('#sim-end').textContent = '';
+    simBubble('note', 'Today · This chat is a made-up example');
+    simGo('start');
+  }
+  function simGo(key) {
+    var n = simCur.nodes[key], tok = simTok, i = 0;
+    $('#sim-choices').textContent = '';
+    (function next() {
+      if (tok !== simTok) return;
+      if (n.msgs && i < n.msgs.length) { var m = n.msgs[i++]; simBubble('them', m, i === 1 ? simCur.who : ''); setTimeout(next, SIM_DELAY); return; }
+      if (n.end) return simEnd(n.end);
+      var box = $('#sim-choices'); box.appendChild(oel('p', 'mini', 'What do you reply?'));
+      n.choices.forEach(function (c) { var b = oel('button', 'btn', c[0]); b.type = 'button'; b.addEventListener('click', function () { if (tok !== simTok) return; box.textContent = ''; simBubble('me', c[0]); setTimeout(function () { simGo(c[1]); }, SIM_DELAY / 2); }); box.appendChild(b); });
+      box.querySelector('button').focus();
+    })();
+  }
+  function simEnd(e) {
+    var out = $('#sim-end'); out.textContent = '';
+    var box = oel('div', 'sc-lvl ' + (e.ok ? 'low' : 'mid')); box.appendChild(oel('h3', '', (e.ok ? '✓ ' : '') + e.title)); box.appendChild(oel('p', '', e.lesson)); out.appendChild(box);
+    out.appendChild(oel('p', 'sub', e.ok ? 'Good habits' : 'Clues you could spot'));
+    var ul = oel('ul', 'sc-todo'); e.clues.forEach(function (c) { ul.appendChild(oel('li', '', c)); }); out.appendChild(ul);
+    if (e.ok) { SIMDONE[simCur.id] = 1; try { localStorage.setItem('zyrix.sims', JSON.stringify(SIMDONE)); } catch (x) {} }
+    var row = oel('div', 'row'), a = oel('button', 'btn btn-primary', e.ok ? 'Play again' : 'Try again'), b = oel('button', 'btn', 'All scenarios'); a.type = 'button'; b.type = 'button';
+    a.addEventListener('click', function () { simStart(simCur); }); b.addEventListener('click', function () { simTok++; $('#sim-play').hidden = true; $('#sim-list').hidden = false; simList(); });
+    row.appendChild(a); row.appendChild(b); out.appendChild(row); a.focus();
+  }
+  function simOpen(from) { simFrom = from; simTok++; $('#view-app').hidden = true; $('#view-about').hidden = true; $('#view-owner').hidden = true; $('#view-check').hidden = true; $('#view-sim').hidden = false; $('#sim-play').hidden = true; $('#sim-list').hidden = false; simList(); window.scrollTo(0, 0); }
+  $('#simbtn').addEventListener('click', function () { simOpen('app'); });
+  $('#aboutsim').addEventListener('click', function () { simOpen('about'); });
+  $('#simback').addEventListener('click', function () { simTok++; $('#view-sim').hidden = true; $(simFrom === 'about' ? '#view-about' : '#view-app').hidden = false; window.scrollTo(0, 0); });
+
+  /* ---- AI explanation (server-side, logged-in users only) ---- */
+  var AI_SECRET = /(pin|password|passcode|passwd|otp|cvv|one[- ]?time (code|pin|password)|card number)\D{0,15}\d{3,}|\b\d{4}[ -]?\d{4}[ -]?\d{4}[ -]?\d{4}\b/i;
+  function aiShow() { var ss = readSession(); $('#ai-box').hidden = !(ss && ss.at); }
+  function aiRender(j) {
+    var out = $('#chk-out'); out.textContent = '';
+    var box = oel('div', 'sc-lvl ' + (j.level === 'high' ? 'high' : j.level === 'low' ? 'low' : 'mid'));
+    box.appendChild(oel('h3', '', 'AI says: ' + (j.title || 'Check result')));
+    if (j.summary) box.appendChild(oel('p', '', j.summary));
+    out.appendChild(box);
+    (j.flags || []).forEach(function (f) { var d = oel('div', 'sc-flag'); d.appendChild(oel('b', '', f.title)); d.appendChild(oel('p', '', f.why)); out.appendChild(d); });
+    if (j.advice && j.advice.length) { out.appendChild(oel('p', 'sub', 'What to do')); var ul = oel('ul', 'sc-todo'); j.advice.forEach(function (a) { ul.appendChild(oel('li', '', a)); }); out.appendChild(ul); }
+    out.appendChild(oel('p', 'mini', 'The AI is a guide, not a guarantee. If in doubt, check with the real company.'));
+  }
+  function aiMsg(t) { var o = $('#chk-out'); o.textContent = ''; o.appendChild(oel('p', 'err', t)); }
+  $('#ai-go').addEventListener('click', function () {
+    var t = $('#chk-in').value.trim();
+    if (t.length < 8) return aiMsg('Paste the message first.');
+    if (!$('#ai-ok').checked) return aiMsg('Tick the box first: confirm you removed all passwords, PINs and card numbers.');
+    if (AI_SECRET.test(t)) return aiMsg('This looks like it has a PIN, password, OTP or card number in it. Remove it first, then try again.');
+    if (navigator.onLine === false) return aiMsg('You are offline. The AI needs the internet. The offline check still works.');
+    var ss = readSession(); if (!ss || !ss.at) return aiMsg('Log in first to use the AI check.');
+    var btn = $('#ai-go'); btn.disabled = true; aiMsg('Asking the AI...');
+    sbFetch('/functions/v1/scam-ai', { text: t }, ss.at).then(function (r) {
+      btn.disabled = false;
+      if (!r.ok || !r.j || !r.j.level) return aiMsg((r.j && r.j.error) || 'The AI could not check this now. Use the offline check.');
+      aiRender(r.j);
+    }).catch(function () { btn.disabled = false; aiMsg('Could not reach the AI. Check your internet and try again.'); });
+  });
+  $('#chkbtn').addEventListener('click', aiShow);
+  $('#aboutchk').addEventListener('click', aiShow);
+
+  /* ---- Real or fake? bank message lesson (made-up examples) ---- */
+  var RF = [
+    { from: 'Standard Bank', msg: 'Standard Bank: Your card has been blocked. Confirm your identity within 24 hours at sb-secure-check.com or the account will be closed.', fake: true,
+      why: 'The link is not the bank\'s address, it pushes you with a deadline, and it asks you to confirm identity through a link. Banks do not do that.' },
+    { from: 'Standard Bank', msg: 'Standard Bank: N$350.00 was paid at a shop with your card ending 4471 on 1 Dec. Not you? Call the number on the back of your card.', fake: false,
+      why: 'It has no link, asks for no code, and sends you to the number on YOUR card. Even so, check the same transaction in your own app before you act.' },
+    { from: 'FNB', msg: 'FNB: Reply with your eWallet PIN so we can release the N$2,000 transfer that is waiting for you.', fake: true,
+      why: 'A PIN is never needed to receive money. Asking for it is the trick used in eWallet scams.' },
+    { from: 'MTC', msg: 'MTC: You won N$5,000 in our lucky draw! Send your card number, expiry date and the 3 digits on the back to claim.', fake: true,
+      why: 'You cannot win a draw you never entered, and card details are never needed for a prize.' }
+  ];
+  function rfRender() {
+    var box = $('#rf-list'); box.textContent = '';
+    RF.forEach(function (ex, i) {
+      var c = oel('div', 'rf-ex'); c.appendChild(oel('p', 'mini', 'Looks like it is from ' + ex.from + ':')); c.appendChild(oel('div', 'msg', ex.msg));
+      var row = oel('div', 'row'), r = oel('div', 'rf-res'); r.setAttribute('aria-live', 'polite');
+      var a = oel('button', 'btn btn-sm', 'Real'), b = oel('button', 'btn btn-sm', 'Fake'); a.type = b.type = 'button';
+      function pick(guess) { var ok = guess === !ex.fake; r.textContent = ''; r.appendChild(oel('b', ok ? 'ok-txt' : 'warn-txt', ok ? 'You got it.' : 'Not quite.')); r.appendChild(oel('p', '', 'It is ' + (ex.fake ? 'FAKE' : 'likely REAL') + '. ' + ex.why)); }
+      a.addEventListener('click', function () { pick(true); }); b.addEventListener('click', function () { pick(false); });
+      row.appendChild(a); row.appendChild(b); c.appendChild(row); c.appendChild(r); box.appendChild(c);
+    });
+  }
+  rfRender();
   $('#ownbtn').addEventListener('click', function () { if (!OWN.is) return; $('#view-app').hidden = true; $('#view-owner').hidden = false; window.scrollTo(0, 0); loadOwner(); });
   $('#ownback').addEventListener('click', function () { $('#view-owner').hidden = true; $('#view-app').hidden = false; $('#ownbody').textContent = ''; window.scrollTo(0, 0); });
   $('#ownref').addEventListener('click', loadOwner);
@@ -957,19 +1417,56 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     runId++; playId++; stopLive();
     try { Sound.setMusic(false); Sound.setFx(false); $('#mus').setAttribute('aria-pressed', 'false'); $('#fxb').setAttribute('aria-pressed', 'false'); } catch (e) {}
     OWN.is = false; $('#ownbtn').hidden = true; $('#view-owner').hidden = true; $('#ownbody').textContent = '';
-    $('#view-app').hidden = true; $('#view-about').hidden = true; $('#view-auth').hidden = false;
+    $('#view-app').hidden = true; $('#view-about').hidden = true; $('#view-check').hidden = true; $('#view-sim').hidden = true; simTok++; $('#chk-in').value = ''; $('#chk-out').textContent = ''; $('#view-auth').hidden = false;
     $('#f-pass').value = ''; $('#err').textContent = '';
     window.scrollTo(0, 0);
     Sound.blip(420);
   }
   $('#out').addEventListener('click', logOut);
   $('#aboutout').addEventListener('click', logOut);
+  /* ---- forgot password ---- */
+  var lastReset = 0;
+  $('#forgot').addEventListener('click', function () {
+    var email = $('#f-email').value.trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('Type your email above first, then press Forgot password.');
+    if (navigator.onLine === false) return fail('You are offline. Connect to the internet first.');
+    if (Date.now() - lastReset < 60000) return fail('Wait a minute before asking again.');
+    if (TS_KEY && !tsTok) { tsInit(); return fail('Tick the robot check box first.'); }
+    lastReset = Date.now();
+    var body = { email: email }; if (TS_KEY) body.gotrue_meta_security = { captcha_token: tsTok };
+    $('#err').textContent = '';
+    sbFetch('/auth/v1/recover?redirect_to=' + encodeURIComponent(location.origin + location.pathname.replace(/[^\/]*$/, '')), body).then(function (r) {
+      tsReset();
+      if (r.ok || r.status === 404) $('#err').textContent = 'If that email has an account, a reset link is on its way. Check your inbox and spam.';
+      else if (r.status === 429) fail('Too many requests. Try again in a few minutes.');
+      else fail('Could not send the email. Try again later.');
+    }).catch(function () { fail('Could not reach the server. Check your internet.'); });
+  });
+  function resetDialog(tok, rt, email) {
+    var ov = oel('div', 'mfa'), bx = oel('div', 'mfa-box'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
+    bx.appendChild(oel('h3', '', 'Choose a new password')); bx.appendChild(oel('p', '', 'At least 10 characters, with letters and numbers.'));
+    var inp = oel('input'); inp.type = 'password'; inp.autocomplete = 'new-password'; inp.setAttribute('aria-label', 'New password'); inp.placeholder = 'New password'; inp.style.letterSpacing = 'normal'; inp.style.fontSize = '16px'; inp.style.textAlign = 'left';
+    var er = oel('p', 'err'); er.setAttribute('role', 'alert');
+    var row = oel('div', 'mfa-row'), ok = oel('button', 'btn btn-primary', 'Save password'); ok.type = 'button'; row.appendChild(ok);
+    bx.appendChild(inp); bx.appendChild(er); bx.appendChild(row); ov.appendChild(bx); document.body.appendChild(ov); inp.focus();
+    function send() {
+      var pw = pwProblem(inp.value, email); if (pw) { er.textContent = pw; return; }
+      ok.disabled = true; er.textContent = '';
+      fetch(SB.url + '/auth/v1/user', { method: 'PUT', headers: { 'Content-Type': 'application/json', apikey: SB.key, Authorization: 'Bearer ' + tok }, body: JSON.stringify({ password: inp.value }) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) {
+          if (!r.ok) { er.textContent = /different|same/i.test(j.msg || j.message || '') ? 'Pick a password you have not used before.' : 'Could not save. The link may have expired. Ask for a new one.'; ok.disabled = false; return; }
+          ov.remove(); saveSession({ access_token: tok, refresh_token: rt, user: j }); enter((j.user_metadata && j.user_metadata.name) || 'Friend');
+        }); }).catch(function () { er.textContent = 'Could not reach the server.'; ok.disabled = false; });
+    }
+    ok.addEventListener('click', send); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') send(); });
+  }
   /* ---- email confirmation link: log in automatically ---- */
   function fromLink() {
     var h = location.hash || '';
     if (h.length < 2 || !/access_token=|error=/.test(h)) return false;
     var q = {}; h.slice(1).split('&').forEach(function (p) { var i = p.indexOf('='); if (i > 0) { try { q[p.slice(0, i)] = decodeURIComponent(p.slice(i + 1).replace(/\+/g, ' ')); } catch (e) {} } });
     try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    if (q.access_token && q.refresh_token && q.type === 'recovery') { resetDialog(q.access_token, q.refresh_token, ''); return true; }
     if (q.access_token && q.refresh_token) {
       sbFetch('/auth/v1/user', null, q.access_token).then(function (r) {
         if (r.ok && r.j && r.j.id) {
@@ -2228,7 +2725,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
         bt.addEventListener('click', function () {
           var k = +bt.dataset.k, good = o[k].ok; if (good) score++;
           [].forEach.call(b.querySelectorAll('.qz-o .btn'), function (z, n) { z.disabled = true; if (o[n].ok) z.classList.add('good'); else if (n === k) z.classList.add('bad'); });
-          var okw = ['Yes! Well done.', 'Spot on.', 'Correct. You are getting good at this.'], msg = good ? okw[Math.floor(Math.random() * okw.length)] : 'Not quite. The answer is: ' + q[1][0] + '.';
+          var okw = ['Yes! Well done.', 'Spot on.', 'Correct. You are getting good at this.'], msg = good ? okw[Math.floor(Math.random() * okw.length)] : 'Not quite, and that is exactly how scammers win. The answer is: ' + q[1][0] + '. Now you know it.';
           var f = b.querySelector('.qz-f'); f.textContent = msg; f.className = 'qz-f ' + (good ? 'ok' : 'no');
           if (good) Sound.success(); else Sound.hit();
           say(msg);
@@ -2242,7 +2739,7 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       logEv('quiz_done', ci, score);
       if ((SCORES[ci] || 0) < score) { SCORES[ci] = score; try { localStorage.setItem('zyrix.scores', JSON.stringify(SCORES)); } catch (e) {} }
       updateProgress();
-      var stars = '★'.repeat(score) + '☆'.repeat(Q.length - score), msg = score === Q.length ? 'Perfect score! You earned the gold star.' : score >= 2 ? 'Good job. You got ' + score + ' out of ' + Q.length + '.' : 'You got ' + score + ' out of ' + Q.length + '. Read the story again and try once more.';
+      var stars = '★'.repeat(score) + '☆'.repeat(Q.length - score), msg = score === Q.length ? 'Perfect score! You earned the gold star.' : score >= 2 ? 'Good job. You got ' + score + ' out of ' + Q.length + '.' : 'You got ' + score + ' out of ' + Q.length + '. No stress, this is how you learn. Watch the story again and try once more.';
       b.innerHTML = '<div class="qz-end"><div class="qz-stars" aria-label="' + score + ' of ' + Q.length + ' stars">' + stars + '</div><p>' + msg + '</p><button type="button" class="btn" id="qzagain">Try again</button></div>';
       Sound.success(); say(msg);
       $('#qzagain').addEventListener('click', function () { stopSpeech(); qi = 0; score = 0; show(); });
