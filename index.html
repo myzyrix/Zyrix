@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="df010611ac2d"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-5szjhgI97T+6SyNXscEkaWlb9zX1t4XoHkH2fPQU9IA=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://kzhpmotpicdpatotjhjn.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="zyrix-build" content="0032bb72daa6"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-F8HHSwQQZXV16yJCOc1mt7zMRCiCom8ALda9FUlEjRc=' 'sha256-YGMSRSjrz+hYmMvl+8uhgApUtdsy5vTmf7Bz3wbgsdk=' https://challenges.cloudflare.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://kzhpmotpicdpatotjhjn.supabase.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(top!==self){try{top.location=self.location}catch(e){document.documentElement.innerHTML=''}}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05080d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zyrix"><meta name="apple-mobile-web-app-status-bar-style" content="black"><title>Zyrix | Learn how cyberattacks happen</title><meta name="description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><link rel="canonical" href="https://myzyrix.github.io/Zyrix/"><meta property="og:type" content="website"><meta property="og:site_name" content="Zyrix"><meta property="og:title" content="Zyrix | Be the one machine still standing"><meta property="og:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta property="og:url" content="https://myzyrix.github.io/Zyrix/"><meta property="og:image" content="https://myzyrix.github.io/Zyrix/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zyrix | Be the one machine still standing"><meta name="twitter:description" content="Namibia is going digital fast, and so are scammers. Zyrix is a free app that shows how attacks happen, so you spot them first. One click can cost millions."><meta name="twitter:image" content="https://myzyrix.github.io/Zyrix/og-image.png">
 <style>[hidden]{display:none!important}html{color-scheme:dark;background:#070b14}body{margin:0}img{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1192,11 +1192,22 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
     if (hosts.length && official && !lookalike.length) { flags.push({ t: 'Link uses an address we know', why: 'The address matches a well-known company, but a link can still be faked in other ways. Open the official app or site yourself.', loc: '' }); }
     score = Math.min(100, score);
     var level = score >= 70 ? 'high' : score >= 45 ? 'high' : score >= 20 ? 'mid' : 'low';
-    var title = score >= 70 ? 'Very likely a scam' : score >= 45 ? 'Likely a scam' : score >= 20 ? 'Be careful' : 'No strong warning signs found';
+    var title = score >= 70 ? 'Many warning signs. Do not act yet' : score >= 45 ? 'Several warning signs. Check first' : score >= 20 ? 'Some signs. Check with the company' : 'No strong warning signs found';
     return { score: score, level: level, title: title, flags: flags, ids: ids };
   }
+  /* Log of pasted texts and their results, so Zy can answer about earlier ones. */
+  window.PASTE_LOG = [];
+  window.logPaste = function (t, res) {
+    t = (t || '').trim(); if (!t) return;
+    var L = window.PASTE_LOG, e = null;
+    for (var i = 0; i < L.length; i++) if (L[i].text === t) e = L[i];
+    if (!e) { e = { text: t, res: '' }; L.push(e); if (L.length > 6) L.shift(); }
+    if (res) e.res = res;
+  };
   function chkRender(res) {
+    window.logPaste(($('#chk-in').value || ''), (res.level || '') + '. ' + (res.title || '') + '. Warning signs: ' + ((res.flags || []).map(function (f) { return f.t; }).join('; ') || 'none'));
     var out = $('#chk-out'); out.textContent = '';
+    window.LASTCHK = { input: ($('#chk-in').value || '').trim(), level: res.level, title: res.title, summary: '', flags: (res.flags || []).map(function (f) { return f.t; }), advice: [] };
     var box = oel('div', 'sc-lvl ' + res.level); box.appendChild(oel('h3', '', res.title));
     var bar = oel('div', 'sc-bar'), fill = oel('i'); fill.style.width = Math.max(4, res.score) + '%'; bar.appendChild(fill); box.appendChild(bar);
     box.appendChild(oel('p', 'mini', res.score >= 20 ? 'Warning signs found: ' + res.flags.length + '. Do not reply, click or pay yet.' : 'Nothing obvious matched. That does not mean it is safe. If you are unsure, contact the company it says it is from, using its official website, app or number.'));
@@ -1348,7 +1359,9 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
   var AI_SECRET = /(pin|password|passcode|passwd|otp|cvv|one[- ]?time (code|pin|password)|card number)\D{0,15}\d{3,}|\b\d{4}[ -]?\d{4}[ -]?\d{4}[ -]?\d{4}\b/i;
   function aiShow() { var ss = readSession(); $('#ai-box').hidden = !(ss && ss.at); }
   function aiRender(j) {
+    window.logPaste(($('#chk-in').value || ''), (j.level || '') + '. ' + (j.title || '') + '. ' + (j.summary || '') + ' Advice: ' + (j.advice || []).slice(0, 3).join(' '));
     var out = $('#chk-out'); out.textContent = '';
+    window.LASTCHK = { input: ($('#chk-in').value || '').trim(), level: j.level, title: j.title || '', summary: j.summary || '', flags: (j.flags || []).map(function (f) { return f.title; }), advice: (j.advice || []).slice(0, 6) };
     var box = oel('div', 'sc-lvl ' + (j.level === 'high' ? 'high' : j.level === 'low' ? 'low' : 'mid'));
     box.appendChild(oel('h3', '', 'AI says: ' + (j.title || 'Check result')));
     if (j.summary) box.appendChild(oel('p', '', j.summary));
@@ -2712,18 +2725,56 @@ body:has(#view-auth:not([hidden])) .bar{display:none}
       return ['What is phishing?', 'What should I do first?', 'How do I stop a fake boss email?', 'What is MFA?'];
     }
     var HIST = [];
+    /* When the user pastes something new, Zy answers from that text only. Earlier chat turns before the paste are not sent. */
+    var seenPaste = null, pasteMark = 0;
+    function noticePaste() {
+      var inp = document.querySelector('#chk-in'), t = inp ? inp.value.trim() : '';
+      if (t && t !== seenPaste) { seenPaste = t; pasteMark = HIST.length; window.logPaste(t, ''); }
+    }
     var ZY_CHIPS = ['What is phishing?', 'What should I do first?', 'Tell me a joke'];
     /* Asks Zy's AI and streams the answer in. onText(full, final, reset) runs as each piece arrives. Falls back to the word list if the AI cannot answer. */
+    /* What is on screen right now (pasted text, checker result, open case), so Zy can answer about it. */
+    function zyContext() {
+      var parts = [], inp = document.querySelector('#chk-in'), typed = inp ? inp.value.trim() : '';
+      if (typed) parts.push('Text pasted in the scam checker (this is the NEWEST pasted text. Answer from it):\n' + typed.slice(0, 600));
+      var lc = window.LASTCHK;
+      var older = (window.PASTE_LOG || []).filter(function (x) { return x.text !== typed; }).slice(-4).reverse();
+      if (older.length) {
+        parts.push('Earlier pasted texts. Use one only if the user refers to it (for example "the previous one", "the first one" or "the MTC one"). Say which one you are using:');
+        older.forEach(function (x, i) { parts.push('Earlier ' + (i + 1) + ': ' + x.text.slice(0, 400) + (x.res ? '\n   Result: ' + x.res.slice(0, 300) : '')); });
+      }
+      if (lc && lc.input === typed) {
+        parts.push('Checker result: ' + (lc.level || '') + '. ' + (lc.title || '') + '. ' + (lc.summary || ''));
+        if (lc.flags && lc.flags.length) parts.push('Warning signs found: ' + lc.flags.join('; '));
+        if (lc.advice && lc.advice.length) parts.push('Checker advice: ' + lc.advice.join(' '));
+      }
+      if (cur > -1 && CASES[cur]) parts.push('Case open now: ' + CASES[cur].title);
+      return parts.join('\n').slice(0, 2400);
+    }
+    /* Answers from what is on screen when the AI is not available. */
+    function contextAns(q) {
+      var low = q.toLowerCase(), lc = window.LASTCHK, typed = (document.querySelector('#chk-in') || {}).value || '';
+      if (!lc && !typed.trim()) return null;
+      if (/(real|official|correct|right) (website|site|address|web|number|contact|link)/.test(low)) {
+        return { text: 'I cannot confirm the company\'s real website or number from here, and I will not guess one. Do not use any link or number in the message. Find the address on the company\'s card, in its official app, or on its official website, then type it yourself. Check it letter by letter.', src: 'Checker', chips: ['What must I do now?', 'What is phishing?'] };
+      }
+      if (/what must i do|what should i do|what do i do|next step|what now|how do i stop/.test(low)) {
+        var adv = lc && lc.advice && lc.advice.length ? lc.advice : ['Do not reply, click any link, or call a number from the message.', 'Contact the company it says it is from, using its official website, app or card number.', 'If you shared a PIN, code or password, contact the company and your bank right away.'];
+        return { text: adv.join(' '), src: 'Checker', chips: ['What is the real website?', 'What is phishing?'] };
+      }
+      return null;
+    }
     function zyAsk(q, onText, sig) {
       var ss = readSession();
+      noticePaste();
       HIST.push({ role: 'user', content: q });
-      function quiet() { var r = answer(q); HIST.push({ role: 'assistant', content: r.text }); if (onText) onText(r.text, true, true); return r; }
+      function quiet() { var r = contextAns(q) || answer(q); HIST.push({ role: 'assistant', content: r.text }); if (onText) onText(r.text, true, true); return r; }
       if (navigator.onLine === false || !ss || !ss.at) return Promise.resolve(quiet());
       var got = '';
       return fetch(SB.url + '/functions/v1/zy-chat', {
         method: 'POST', signal: sig,
         headers: { 'Content-Type': 'application/json', apikey: SB.key, Authorization: 'Bearer ' + ss.at },
-        body: JSON.stringify({ messages: HIST.slice(-8), stream: true })
+        body: JSON.stringify({ messages: HIST.slice(pasteMark).slice(-8), stream: true, context: zyContext() })
       }).then(function (res) {
         var ct = res.headers.get('content-type') || '';
         if (!res.ok || !res.body || ct.indexOf('text/plain') < 0) {
